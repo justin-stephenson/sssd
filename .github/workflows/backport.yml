@@ -18,6 +18,8 @@ jobs:
           include_labels: |
             Tests
             Trivial
+            help wanted
           set_labels: |
             no-backport
             autobackport
+            space test
